@@ -1,0 +1,468 @@
+@import url('https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&display=swap');
+
+/* 顏色變數設定 */
+:root {
+    --bg-main: #f9f8f4;
+    --bg-light-green: #eef1e6;
+    --bg-beige: #f4efe6;
+    --text-dark: #3a402c;
+    --text-green: #5c7143;
+    --primary-color: #5c7143;
+}
+
+/* 基礎設定 */
+body,
+html {
+    margin: 0;
+    padding: 0;
+    font-family: '微軟正黑體', 'PingFang TC', sans-serif;
+    color: var(--text-dark);
+    background-color: var(--bg-main);
+    scroll-behavior: smooth;
+}
+
+/* 頂部導覽列 */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: rgba(249, 248, 244, 0.95);
+    box-sizing: border-box;
+    z-index: 1000;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: var(--text-dark);
+    margin-left: 20px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* 通用區塊設定 */
+.section {
+    padding: 100px 50px;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bg-light-green {
+    background-color: var(--bg-light-green);
+}
+
+.bg-beige {
+    background-color: var(--bg-beige);
+}
+
+.container {
+    max-width: 1200px;
+    width: 100%;
+}
+
+/* 標題樣式 */
+.section-title {
+    font-size: 36px;
+    color: var(--text-green);
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.section-title span {
+    font-size: 24px;
+    color: var(--text-dark);
+}
+
+.section-title.center {
+    justify-content: center;
+}
+
+.center-text {
+    text-align: center;
+}
+
+.subtitle {
+    color: #666;
+    margin-bottom: 40px;
+}
+
+/* 按鈕樣式 */
+.btn {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 12px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    margin-top: 20px;
+}
+
+.btn-outline {
+    display: inline-block;
+    border: 1px solid var(--primary-color);
+    color: var(--primary-color);
+    padding: 8px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+.btn-outline.small {
+    padding: 5px 15px;
+    font-size: 13px;
+}
+
+/* 首頁 Hero (16:9 版面分配) */
+#hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100vh;
+    padding: 80px 50px 0 50px;
+    max-width: 1400px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+.hero-content {
+    flex: 0 0 25%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    z-index: 2;
+}
+
+.hero-content h1 {
+    font-size: 56px;
+    line-height: 1.2;
+    margin-bottom: 10px;
+    color: var(--text-dark);
+    white-space: nowrap;
+}
+
+.hero-image {
+    flex: 0 0 75%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.hero-image img {
+    width: 95%;
+    height: auto;
+    max-height: 80vh;
+    object-fit: contain;
+}
+
+/* 01 關於我 (均分三等份) */
+.about-layout {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.about-text,
+.about-center,
+.about-traits {
+    flex: 1;
+}
+
+.about-text p {
+    line-height: 2.2;
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+.about-center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.about-center img {
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    border-radius: 15px;
+    border: 12px solid #ffffff;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    object-fit: cover;
+}
+
+.name-signature {
+    font-family: 'Ma Shan Zheng', 'DFKai-SB', serif;
+    font-size: 46px;
+    color: var(--text-dark);
+    margin-top: 25px;
+    letter-spacing: 5px;
+    text-shadow: 2px 2px 4px rgba(92, 113, 67, 0.4);
+    transform: rotate(-3deg);
+}
+
+.about-traits {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.about-traits ul {
+    list-style: none;
+    padding: 0;
+    line-height: 3;
+    font-weight: bold;
+    font-size: 17px;
+    color: var(--text-dark);
+}
+
+/* 02 芝麻介紹 (左右各半版面) */
+.split-layout {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.split-text {
+    flex: 1;
+    text-align: left;
+}
+
+.split-text p {
+    line-height: 2;
+    font-size: 16px;
+    color: #555;
+}
+
+.split-image {
+    flex: 1;
+}
+
+.split-image img {
+    width: 100%;
+    border-radius: 20px;
+    object-fit: cover;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* 03 芝麻栽種節氣 (無限輪播) */
+.carousel-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin-top: 40px;
+    width: 100%;
+}
+
+.carousel-container {
+    /* 每個項目 160px * 6 個 + 每個間距 30px * 5 個 = 1110px */
+    width: 1110px;
+    max-width: 90%;
+    /* 確保在螢幕較小的筆電上不會超出邊界 */
+    overflow: hidden;
+}
+
+.carousel-track {
+    display: flex;
+    gap: 30px;
+}
+
+.solar-item {
+    flex: 0 0 160px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.circle-img {
+    width: 100px;
+    height: 100px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    margin: 0 auto 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.solar-item h3 {
+    margin: 5px 0;
+    color: var(--text-dark);
+}
+
+.solar-item p {
+    margin: 0;
+    color: #888;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.solar-item span {
+    display: block;
+    margin-top: 5px;
+    font-size: 13px;
+    color: var(--text-green);
+}
+
+.carousel-btn {
+    background: none;
+    border: none;
+    font-size: 60px;
+    color: var(--text-green);
+    cursor: pointer;
+    padding: 0 20px;
+    transition: transform 0.2s, color 0.2s;
+    user-select: none;
+}
+
+.carousel-btn:hover {
+    color: var(--text-dark);
+    transform: scale(1.2);
+}
+
+/* 03 芝麻生長時間軸 (垂直設計) */
+.planting-timeline-container {
+    margin-top: 80px;
+    padding-top: 50px;
+    border-top: 1px dashed #ccc;
+}
+
+.timeline-title {
+    color: var(--text-green);
+    font-size: 24px;
+    margin-bottom: 40px;
+}
+
+.vertical-timeline {
+    max-width: 800px;
+    margin: 0 auto;
+    position: relative;
+    text-align: left;
+}
+
+.vertical-timeline::before {
+    content: '';
+    position: absolute;
+    left: 150px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: var(--primary-color);
+    opacity: 0.3;
+}
+
+.v-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.v-term {
+    width: 120px;
+    text-align: right;
+    font-weight: bold;
+    font-size: 18px;
+    color: var(--text-dark);
+    padding-right: 20px;
+}
+
+.v-term span {
+    display: block;
+    font-size: 13px;
+    color: #888;
+    font-weight: normal;
+}
+
+.v-dot {
+    width: 14px;
+    height: 14px;
+    background: white;
+    border: 3px solid var(--primary-color);
+    border-radius: 50%;
+    position: absolute;
+    left: 141px;
+    z-index: 2;
+}
+
+.v-content {
+    padding-left: 50px;
+    flex: 1;
+}
+
+.v-content h4 {
+    margin: 0 0 5px 0;
+    color: var(--text-green);
+    font-size: 18px;
+}
+
+.v-content p {
+    margin: 0;
+    color: #666;
+    font-size: 15px;
+}
+
+/* 04 產品介紹 (Grid 五欄) */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    /* 這裡將 4 改成了 5，讓五個產品並排 */
+    gap: 20px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    padding: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.product-info h3 {
+    margin: 15px 0 5px;
+}
+
+.product-info p {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+/* 頁尾 */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: var(--bg-main);
+    font-size: 14px;
+    color: #888;
+}
+
+/* 縮放特效 (JS 觸發) */
+.animate-zoom {
+    opacity: 0;
+    transform: translateY(30px) scale(0.95);
+    transition: all 0.8s ease-out;
+}
+
+.animate-zoom.show {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
